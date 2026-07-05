@@ -1,0 +1,22 @@
+# Secrets — never commit credentials or private keys
+.env.local
+.env
+*.pem
+*.key
+
+# Runtime artifacts
+python-service/logs/
+python-service/trades.db
+python-service/trades.db-*
+*.log
+*.jsonl
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
